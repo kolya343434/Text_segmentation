@@ -1,0 +1,1 @@
+numpy\npillow\nmatplotlib\n
